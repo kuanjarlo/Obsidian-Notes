@@ -8,7 +8,6 @@
 		{"id":"8492c9b5105a0b35","type":"text","text":"Yes, naa ra siya\" (Available)","x":225,"y":-470,"width":180,"height":80,"color":"4"},
 		{"id":"fbd52adc365637d4","type":"text","text":"They give you a time to call back","x":89,"y":-50,"width":265,"height":80,"color":"4"},
 		{"id":"6a68cc8ff840afcf","type":"text","text":"Sige, pwede pa-connect kadiyot? Naa lang koy e pangutana.","x":225,"y":-330,"width":180,"height":120,"color":"5"},
-		{"id":"576899527ec8b591","type":"text","text":"They give you the name","x":17,"y":-730,"width":180,"height":60,"color":"4"},
 		{"id":"b843eab60b64becf","type":"text","text":"Ahh okay, naa ba sila karon? or day-off nila?","x":17,"y":-630,"width":180,"height":100,"color":"5"},
 		{"id":"1232ac14f4a6d0ba","type":"text","text":"They refuse to give the name / \"Bawal mi muhatag ug name\" / \"I-email lang sa info","x":-800,"y":-530,"width":250,"height":90,"color":"1"},
 		{"id":"38b9986b01123ae8","type":"text","text":"I understand, kabalo ko trabaho nimo na i-filter ang mga calls. \n\nUnsa man ang best way or standard process ninyo para ma-paabot ni nako sa iyaha?\n\nnga dili nako ma-samok inyong front desk?","x":-800,"y":-390,"width":250,"height":250,"color":"5"},
@@ -16,7 +15,8 @@
 		{"id":"966e621a8955d417","type":"text","text":"Okaayy, mga what time man usually pinaka nindot na i-timing ug tawag para dili nako siya ma-istorbo?","x":-178,"y":-330,"width":178,"height":170,"color":"5"},
 		{"id":"1eeb553870d6a633","type":"text","text":"They refuse to give a time / \"I-email or Viber lang\"","x":-499,"y":-50,"width":250,"height":80,"color":"1"},
 		{"id":"aa5eac5af7964b12","type":"text","text":"Sige, salamat kaayo! Tawag lang ko ugma around [Time].","x":89,"y":90,"width":261,"height":80,"color":"5"},
-		{"id":"203ddeae9f2214e6","type":"text","text":"Sige way problema. Unsa ang best email or Viber na ma-basa niya dayon para dili nako ma-samok inyong front desk?","x":-489,"y":90,"width":230,"height":150,"color":"5"}
+		{"id":"203ddeae9f2214e6","type":"text","text":"Sige way problema. Unsa ang best email or Viber na ma-basa niya dayon para dili nako ma-samok inyong front desk?","x":-489,"y":90,"width":230,"height":150,"color":"5"},
+		{"id":"576899527ec8b591","type":"text","text":"They give you the name","x":17,"y":-770,"width":180,"height":60,"color":"4"}
 	],
 	"edges":[
 		{"id":"f51b7da02ef0708b","fromNode":"2d04923cf6c38ded","fromSide":"bottom","toNode":"f5570fa7058ff8d9","toSide":"top"},
