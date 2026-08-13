@@ -4,5 +4,9 @@
   "obsidian-git",
   "obsidian-kanban",
   "obsidian-mind-map",
-  "terminal"
+  "terminal",
+  "obsidian-tasks-plugin",
+  "calendar",
+  "obsidian-icon-folder",
+  "obsidian-spaced-repetition"
 ]
